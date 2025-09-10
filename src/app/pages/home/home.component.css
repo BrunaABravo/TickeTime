@@ -1,0 +1,57 @@
+/* Header */
+.header {
+  background-color: #D6EFCD;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: darkgreen;
+  display: flex;
+  align-items: center;
+}
+.logo-img {
+  height: auto;
+  max-height: 200px; 
+  margin-left: 1rem;
+}
+
+.brand {
+  margin-left: 5px;
+}
+
+.user-icon {
+  color: rgba(48, 68, 57, 255);
+  font-size: 28px;
+}
+
+/* Container */
+.container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Botões */
+.btn {
+  background-color: #83B76B;
+  border: none;
+  padding: 15px 200px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #6aae64;
+}
